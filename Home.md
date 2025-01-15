@@ -11,4 +11,4 @@ CentOS7 has [gone out of support](https://www.redhat.com/en/topics/linux/centos-
 
 You can download or clone the code here for your own site setups. The [docs](https://docker-migrid.readthedocs.io/en/latest) include basic set up help and a complete list of `env` variables to tweak the container environment to your liking. 
 
-We offer templates for getting something up and running quickly with the `EMULATE_X` variables, but for actual production deployments it is necessary to do proper integration to fit the site configuration and features. We have tried to outline the integration tasks on SiteIntegrationTasks.
+We offer templates for getting something up and running quickly with the `EMULATE_X` variables, but for actual production deployments it is necessary to do proper integration to fit the site configuration and features. We have tried to outline the integration tasks on [[Site Integration Tasks|Site-Integration-Tasks]].
